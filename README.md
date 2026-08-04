@@ -23,16 +23,6 @@ I build end-to-end products — database schema to React component to the LLM pi
 
 <br />
 
-### Selected Work
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[project-one](https://github.com/cuddle-dev/project-one)** | RAG platform over 2M+ documents with hybrid search and citation-grounded answers | `Next.js` `FastAPI` `pgvector` |
-| **[project-two](https://github.com/cuddle-dev/project-two)** | Multi-agent workflow runtime with tool sandboxing and step-level replay | `TypeScript` `Node` `Redis` |
-| **[project-three](https://github.com/cuddle-dev/project-three)** | LLM eval harness that regression-tests prompts in CI before they ship | `Python` `Pytest` `Actions` |
-
-<br />
-
 ### How I Work
 
 - **Ship the boring version first.** A working v1 with a dumb heuristic beats a clever pipeline that never lands.
@@ -40,8 +30,3 @@ I build end-to-end products — database schema to React component to the LLM pi
 - **Optimize the p95, not the demo.** Users experience the slow path far more than the happy path.
 
 <br />
-
-<div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=cuddle-dev&show_icons=true&hide_border=true&hide_title=true&theme=transparent&icon_color=6366F1&include_all_commits=true&count_private=true&hide=issues" alt="GitHub stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cuddle-dev&layout=compact&hide_border=true&hide_title=true&theme=transparent&langs_count=6" alt="Top languages" />
-</div>
